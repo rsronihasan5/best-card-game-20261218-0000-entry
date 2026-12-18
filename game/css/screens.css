@@ -1,0 +1,40 @@
+/* Title, draft, tutorial, win and loss screens. */
+.hero{text-align:center;padding:34px 10px 8px}
+.hero .lanterns{font-size:40px;letter-spacing:14px;filter:drop-shadow(0 0 16px rgba(242,182,79,.8))}
+.hero h1{font-size:74px;letter-spacing:.16em;line-height:1.02;
+  background:linear-gradient(#fff3cf,#f2b64f 60%,#b97a1e);-webkit-background-clip:text;background-clip:text;color:transparent;
+  text-shadow:0 0 0 transparent}
+.hero .tag{font-size:20px;color:var(--ink);margin-top:6px}
+.hero .sub{color:var(--dim);font-size:15.5px;max-width:760px;margin:10px auto 0;line-height:1.55}
+.wheel{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0 6px}
+.wheel .w{background:#10233c;border:1px solid var(--line);border-radius:14px;padding:10px 16px;font-size:16px;font-weight:700}
+.wheel .arr{align-self:center;color:var(--gold);font-size:20px;font-weight:900}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:980px;margin:22px auto 0}
+.mode{background:linear-gradient(170deg,var(--panel2),#0d1f36);border:1.5px solid var(--line);
+  border-radius:18px;padding:18px;text-align:left;color:var(--ink);box-shadow:var(--shadow);
+  transition:transform .13s,border-color .13s}
+.mode:hover{transform:translateY(-4px);border-color:var(--gold)}
+.mode .ic{font-size:38px}.mode h3{font-size:21px;margin:6px 0 5px}
+.mode p{margin:0;color:var(--dim);font-size:14.5px;line-height:1.5}
+.diffrow{display:flex;gap:9px;justify-content:center;margin-top:18px;flex-wrap:wrap;align-items:center}
+.diff{border:1px solid var(--line);background:#10233c;color:var(--dim);border-radius:999px;
+  padding:7px 17px;font-size:15px;font-weight:700}
+.diff.on{background:var(--gold);color:#2a1a05;border-color:var(--gold)}
+.panel{background:linear-gradient(170deg,rgba(26,51,84,.96),rgba(11,24,42,.97));border:1.5px solid var(--line);
+  border-radius:20px;padding:26px 30px;box-shadow:var(--shadow);max-width:900px;margin:26px auto}
+.panel h2{font-size:38px;text-align:center}
+.panel .lede{text-align:center;color:var(--dim);font-size:16.5px;line-height:1.55}
+.draft{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.relic-card{background:linear-gradient(170deg,#2a2110,#171106);border:2px solid #8a6428;border-radius:16px;
+  padding:18px 16px;color:var(--ink);text-align:center;transition:transform .13s,box-shadow .13s}
+.relic-card:hover{transform:translateY(-5px);box-shadow:0 18px 34px rgba(242,182,79,.25)}
+.relic-card .ic{font-size:46px}.relic-card h3{font-size:19px;margin:7px 0 5px;color:var(--gold2)}
+.relic-card p{margin:0;color:#e6d3a3;font-size:14.5px;line-height:1.5}
+.howto{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px;margin-top:16px;font-size:15px;line-height:1.55}
+.howto b{color:var(--gold2)}
+.breakdown{max-width:520px;margin:18px auto 0;font-size:16.5px}
+.breakdown .row{display:flex;justify-content:space-between;padding:7px 4px;border-bottom:1px dashed #35557d}
+.breakdown .row.total{font-weight:900;color:var(--gold2);border-bottom:none;font-size:19px}
+.endface{font-size:74px;text-align:center;filter:drop-shadow(0 0 22px rgba(242,182,79,.65))}
+.center{text-align:center}.mt{margin-top:18px}
+@media(max-width:900px){.modes,.draft{grid-template-columns:1fr}.hero h1{font-size:46px}.howto{grid-template-columns:1fr}}

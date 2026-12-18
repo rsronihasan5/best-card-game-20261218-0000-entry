@@ -1,0 +1,58 @@
+/* Card faces: suit told by colour AND shape, readable at thumbnail size. */
+.card{
+  --suit:#f2b64f; position:relative;width:132px;height:184px;border-radius:14px;flex:0 0 auto;
+  background:linear-gradient(165deg,#fff7e3,#f3dfb4 70%,#e8c98d);color:#2b1d0c;
+  border:3px solid var(--suit);box-shadow:0 10px 24px rgba(0,0,0,.5);
+  padding:8px 9px;display:flex;flex-direction:column;user-select:none;
+  transition:transform .15s,box-shadow .15s,outline-color .15s;outline:3px solid transparent}
+.card.ember{--suit:var(--ember)} .card.tide{--suit:var(--tide)}
+.card.thorn{--suit:#2fae57} .card.bell{--suit:#d99a1f}
+.card .top{display:flex;justify-content:space-between;align-items:flex-start}
+.card .cost{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9b0,#f2b64f 60%,#c07f1e);
+  border:2px solid #8a6428;display:grid;place-items:center;font-size:19px;font-weight:900;color:#3a2403}
+.card .shape{font-size:30px;line-height:1;color:var(--suit);text-shadow:0 1px 0 #0003}
+.card .art{height:62px;margin:3px 0;border-radius:9px;display:grid;place-items:center;font-size:44px;
+  background:radial-gradient(circle at 50% 35%,#ffffffcc,transparent 62%),linear-gradient(160deg,var(--suit),#24344d 130%);
+  color:#fff;text-shadow:0 3px 8px rgba(0,0,0,.55);border:1px solid #0003}
+.card .name{font-size:14.5px;font-weight:900;line-height:1.08;min-height:32px}
+.card .suitline{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6b5322;font-weight:700}
+.card .rules{font-size:11.5px;line-height:1.25;color:#4a3814;margin-top:2px}
+.card .power{position:absolute;right:7px;bottom:6px;width:38px;height:38px;border-radius:10px;
+  background:#1b2c44;color:#fff;display:grid;place-items:center;font-size:21px;font-weight:900;
+  border:2px solid var(--suit)}
+.card .kw{position:absolute;left:8px;bottom:9px;font-size:10.5px;font-weight:900;letter-spacing:.06em;
+  background:var(--suit);color:#fff;border-radius:6px;padding:2px 6px;text-transform:uppercase}
+.card.playable{cursor:pointer}
+.card.playable:hover{transform:translateY(-14px) rotate(-1deg);box-shadow:0 22px 34px rgba(0,0,0,.6)}
+.card.selected{transform:translateY(-18px);outline-color:#fff;box-shadow:0 0 0 4px var(--gold),0 24px 38px rgba(0,0,0,.65)}
+.card.unaffordable{filter:grayscale(.65) brightness(.72)}
+.card.mini{width:92px;height:122px;padding:6px 7px;border-width:2.5px}
+.card.mini .art{height:42px;font-size:30px}.card.mini .name{font-size:11.5px;min-height:26px}
+.card.mini .rules,.card.mini .suitline{display:none}.card.mini .cost{width:27px;height:27px;font-size:15px}
+.card.mini .power{width:30px;height:30px;font-size:17px}.card.mini .shape{font-size:22px}
+.card.back{background:
+  repeating-linear-gradient(45deg,#1a3354 0 10px,#13263f 10px 20px);
+  border-color:#8a6428;color:var(--gold2);align-items:center;justify-content:center;text-align:center}
+.card.back .lantern{font-size:52px;filter:drop-shadow(0 0 14px rgba(242,182,79,.9))}
+.card.back .backname{font-size:11px;letter-spacing:.3em;font-weight:900}
+.card.intent{outline:3px dashed var(--danger);outline-offset:2px}
+.intent-tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);white-space:nowrap;z-index:3;
+  background:#5c1224;border:1px solid var(--danger);color:#ffd7de;font-size:11px;font-weight:900;
+  letter-spacing:.05em;border-radius:999px;padding:2px 9px}
+.card .counter-bonus{position:absolute;top:44px;right:6px;background:#14532d;color:#bbf7d0;
+  font-size:11px;font-weight:900;border-radius:6px;padding:1px 6px}
+
+.hand .card{width:118px;height:166px}
+.hand .card .art{height:48px;font-size:36px}
+.btn .kbd{background:rgba(0,0,0,.18);border-color:rgba(0,0,0,.35);color:inherit}
+
+.hand .card{flex:0 1 118px;min-width:84px}
+.hand .card .rules{display:none}
+.hand .card .name{font-size:13px}
+.card.mini .name{font-size:10.5px;padding-right:26px;min-height:24px}
+.side>*{min-width:0}
+.handwrap{overflow:hidden}
+
+.card.mini .art{height:36px;font-size:26px}
+.card.mini .name{font-size:10px;line-height:1.05;min-height:22px;padding-right:24px}
+.card .suitline{font-size:10px;letter-spacing:.07em;white-space:nowrap;overflow:hidden}
